@@ -33,7 +33,7 @@ services:
       - ./packages/api/.env.docker
 
   langscout-mongodb:
-    image: mongo:latest@sha256:98028cf281bb5d49ace5e1ddbd4509e8f1382fe80ef1cf101eeefdc106d76cd4
+    image: mongo:latest@sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b
     ports:
       - "27017:27017"
     environment:
